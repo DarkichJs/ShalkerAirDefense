@@ -1,0 +1,16 @@
+name: ShalkerPVO
+version: ${project.version}
+main: com.anton.shalkerpvo.ShalkerPVO
+api-version: '1.21'
+description: Spawns Shulkers that only target Phantoms
+
+commands:
+  shalkerpvo:
+    description: PVO Shulker management
+    usage: /shalkerpvo <spawn|list|kill>
+    permission: shalkerpvo.use
+
+permissions:
+  shalkerpvo.use:
+    description: Allows using PVO Shulker commands
+    default: op
